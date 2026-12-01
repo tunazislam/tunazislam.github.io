@@ -24,9 +24,10 @@ I am a Postdoctoral Research Associate in the [Thomas Lord Department of Compute
 
 Recent News
 ======
+* 🏛️ December 01, 2026: Joined as a **Postdoctoral Research Associate** in the [Thomas Lord Department of Computer Science](https://www.cs.usc.edu/) and the [Information Sciences Institute (ISI)](https://www.isi.edu/) at the [University of Southern California](https://www.usc.edu/), working with [Dr. Emilio Ferrara](https://www.emilio.ferrara.name/) in the HUMANS Lab.
 * &#x1F4DD; November 12, 2026: **Long paper** accepted to publish in [EACL 2027](https://2027.eacl.org/) (Main Conference).
 * November 06–10, 2026: Attended [AACL-IJCNLP 2026](https://2026.aaclnet.org/) and presented our work [Iterative Topic Taxonomy Induction with LLMs: A Case Study of Electoral Advertising](https://aclanthology.org/2026.findings-aacl.99.pdf).
-* 🎉 November 05, 2026: Excited to share that I will be joining the [Department of Computer Science](https://stevens-computing-ai.usc.edu/) and [Information Sciences Institute (ISI)](https://www.isi.edu/) at [University of Southern California (USC)](https://www.usc.edu/) as a **Postdoctoral Research Associate** starting in December 2026, working with [Dr. Emilio Ferrara](https://www.emilio.ferrara.name/)!
+* 🎉 November 05, 2026: Excited to share that I will be joining at [University of Southern California (USC)](https://www.usc.edu/) as a **Postdoctoral Research Associate** starting in December 2026, working with [Dr. Emilio Ferrara](https://www.emilio.ferrara.name/)!
 * October 21, 2026: **Area Chair (AC)** of ACL Rolling Review (ARR).
 * 🎤 October 08, 2026: Gave an invited talk at the College of Engineering & Sciences, University of Texas Permian Basin (UTPB) on <span style="color:red">"From Text to Structure: Interpretable and Auditable AI for Communication"</span>.
 * &#x1F4DD; September 08, 2026: **Long paper** accepted to publish in [AACL-IJCNLP 2026](https://2026.aaclnet.org/).
