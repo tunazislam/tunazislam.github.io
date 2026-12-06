@@ -9,47 +9,6 @@ Publication Lists:
 <br>
 <b>⚀</b> indicates <b>papers co-authored with students whom I mentored</b>.
 
-## **Preprints, Papers Under Review:**
-<div style="display: flex; align-items: center; margin-bottom: 20px;">
-  <img src="/images/PGCD_Framework.png" alt="Thumbnail" style="width: 150px; height: auto; margin-right: 15px;">
-  <div>
-    <a href="http://tunazislam.github.io/publications/pareto-teacher-alignment" style="color: #4a4a83;" onmouseover="this.style.color='black';" onmouseout="this.style.color='#4a4a83';"><b> Pareto-Dominance Supervision for Reducing Demographic Framing Disparities </b></a>
-    <br>
-    <b>Tunazzina Islam</b>. Under Review. 
-    <br>
-    <a href="https://arxiv.org/abs/2606.10126" style="color: #5f5147;" onmouseover="this.style.color='black';" onmouseout="this.style.color='#5f5147';">[arXiv]</a> 
-  </div>
-</div>
-<div style="display: flex; align-items: center; margin-bottom: 20px;">
-  <img src="/images/claim_climate.png" alt="Thumbnail" style="width: 150px; height: auto; margin-right: 15px;">
-  <div>
-    <a href="http://tunazislam.github.io/publications/claim-climate" style="color: #4a4a83;" onmouseover="this.style.color='black';" onmouseout="this.style.color='#4a4a83';"><b> Climate Claims Across Platforms: Comparing Meta Advertising and Bluesky Public Discourse </b></a>	⚀ 
-    <br>
-    <b>Tunazzina Islam</b>, Samantha Sudhoff, Jingying Hu, Cheng Wang, Zhaoqing Wu, Edward Wang. Preprint, 2026. Under Review.
-    <br>
-  </div>
-</div>
-<div style="display: flex; align-items: center; margin-bottom: 20px;">
-  <img src="/images/paid_public_climate.png" alt="Thumbnail" style="width: 150px; height: auto; margin-right: 15px;">
-  <div>
-    <a href="http://tunazislam.github.io/publications/paidvspublic-climate" style="color: #4a4a83;" onmouseover="this.style.color='black';" onmouseout="this.style.color='#4a4a83';"><b> Paid Voices vs. Public Feeds: Interpretable Cross-Platform Theme-Based Analysis of Climate Discourse </b></a>	⚀ 
-    <br>
-    Samantha Sudhoff*, Pranav Perumal, Zhaoqing Wu, <b>Tunazzina Islam*</b>. Under Review.
-    <br>
-    <a href="https://arxiv.org/pdf/2601.13317" style="color: #5f5147;" onmouseover="this.style.color='black';" onmouseout="this.style.color='#5f5147';">[arXiv]</a> 
-  </div>
-</div>
-<div style="display: flex; align-items: center; margin-bottom: 20px;">
-  <img src="/images/RAG_DPO_AGORA.jpg" alt="Thumbnail" style="width: 150px; height: auto; margin-right: 15px;">
-  <div>
-    <a href="http://tunazislam.github.io/publications/RAG-DPO-AGORA" style="color: #4a4a83;" onmouseover="this.style.color='black';" onmouseout="this.style.color='#4a4a83';"><b> Retrieval Improvements Do Not Guarantee Better Answers: A Study of RAG for AI Policy QA </b></a>	⚀ 
-    <br>
-    Saahil Mathur, Ryan David Rittner, Vedant Ajit Thakur, Daniel Stuart Schiff, <b>Tunazzina Islam</b>. Under Review.
-    <br>
-     <a href="https://arxiv.org/pdf/2603.24580" style="color: #5f5147;" onmouseover="this.style.color='black';" onmouseout="this.style.color='#5f5147';">[arXiv]</a> 
-  </div>
-</div>
-
 ## **Doctoral Consortium:** 
 
 <div style="display: flex; align-items: center; margin-bottom: 20px;">
@@ -227,6 +186,47 @@ Publication Lists:
     <b>Tunazzina Islam</b>, Dan Goldwasser. 2021 IEEE 15th International Conference on Semantic Computing <a href="https://www.ieee-icsc.org/" >(ICSC 2021)</a>, pp. 362-365. [Acceptance rate: 30%]
     <br>
     <a href="https://ieeexplore.ieee.org/document/9364605" style="color: #5f5147;" onmouseover="this.style.color='black';" onmouseout="this.style.color='#5f5147';">[Paper link]</a> <a href="https://arxiv.org/pdf/2012.09332.pdf" style="color: #5f5147;" onmouseover="this.style.color='black';" onmouseout="this.style.color='#5f5147';">[arXiv]</a> <a href="https://github.com/tunazislam/Yoga-User-Network-YUN" style="color: #5f5147;" onmouseover="this.style.color='black';" onmouseout="this.style.color='#5f5147';">[Code]</a> <a href="https://tunazislam.github.io/files/IEEE_ICSC_YUN.pdf" style="color: #5f5147;" onmouseover="this.style.color='black';" onmouseout="this.style.color='#5f5147';">[Slide]</a> 
+  </div>
+</div>
+
+## **Preprints, Papers Under Review:**
+<div style="display: flex; align-items: center; margin-bottom: 20px;">
+  <img src="/images/PGCD_Framework.png" alt="Thumbnail" style="width: 150px; height: auto; margin-right: 15px;">
+  <div>
+    <a href="http://tunazislam.github.io/publications/pareto-teacher-alignment" style="color: #4a4a83;" onmouseover="this.style.color='black';" onmouseout="this.style.color='#4a4a83';"><b> Pareto-Dominance Supervision for Reducing Demographic Framing Disparities </b></a>
+    <br>
+    <b>Tunazzina Islam</b>. Under Review. 
+    <br>
+    <a href="https://arxiv.org/abs/2606.10126" style="color: #5f5147;" onmouseover="this.style.color='black';" onmouseout="this.style.color='#5f5147';">[arXiv]</a> 
+  </div>
+</div>
+<div style="display: flex; align-items: center; margin-bottom: 20px;">
+  <img src="/images/claim_climate.png" alt="Thumbnail" style="width: 150px; height: auto; margin-right: 15px;">
+  <div>
+    <a href="http://tunazislam.github.io/publications/claim-climate" style="color: #4a4a83;" onmouseover="this.style.color='black';" onmouseout="this.style.color='#4a4a83';"><b> Climate Claims Across Platforms: Comparing Meta Advertising and Bluesky Public Discourse </b></a>	⚀ 
+    <br>
+    <b>Tunazzina Islam</b>, Samantha Sudhoff, Jingying Hu, Cheng Wang, Zhaoqing Wu, Edward Wang. Preprint, 2026. Under Review.
+    <br>
+  </div>
+</div>
+<div style="display: flex; align-items: center; margin-bottom: 20px;">
+  <img src="/images/paid_public_climate.png" alt="Thumbnail" style="width: 150px; height: auto; margin-right: 15px;">
+  <div>
+    <a href="http://tunazislam.github.io/publications/paidvspublic-climate" style="color: #4a4a83;" onmouseover="this.style.color='black';" onmouseout="this.style.color='#4a4a83';"><b> Paid Voices vs. Public Feeds: Interpretable Cross-Platform Theme-Based Analysis of Climate Discourse </b></a>	⚀ 
+    <br>
+    Samantha Sudhoff*, Pranav Perumal, Zhaoqing Wu, <b>Tunazzina Islam*</b>. Under Review.
+    <br>
+    <a href="https://arxiv.org/pdf/2601.13317" style="color: #5f5147;" onmouseover="this.style.color='black';" onmouseout="this.style.color='#5f5147';">[arXiv]</a> 
+  </div>
+</div>
+<div style="display: flex; align-items: center; margin-bottom: 20px;">
+  <img src="/images/RAG_DPO_AGORA.jpg" alt="Thumbnail" style="width: 150px; height: auto; margin-right: 15px;">
+  <div>
+    <a href="http://tunazislam.github.io/publications/RAG-DPO-AGORA" style="color: #4a4a83;" onmouseover="this.style.color='black';" onmouseout="this.style.color='#4a4a83';"><b> Retrieval Improvements Do Not Guarantee Better Answers: A Study of RAG for AI Policy QA </b></a>	⚀ 
+    <br>
+    Saahil Mathur, Ryan David Rittner, Vedant Ajit Thakur, Daniel Stuart Schiff, <b>Tunazzina Islam</b>. Under Review.
+    <br>
+     <a href="https://arxiv.org/pdf/2603.24580" style="color: #5f5147;" onmouseover="this.style.color='black';" onmouseout="this.style.color='#5f5147';">[arXiv]</a> 
   </div>
 </div>
 
